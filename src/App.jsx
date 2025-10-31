@@ -23,7 +23,8 @@ function App() {
     setLoading(true)
 
     try {
-      const response = await fetch('/call', {
+      const apiUrl = import.meta.env.VITE_API_URL || 'http://localhost:3000'
+      const response = await fetch(`${apiUrl}/call`, {
         method: 'POST',
         headers: {
           'Content-Type': 'application/json',
