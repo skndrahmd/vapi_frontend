@@ -38,7 +38,7 @@ function App() {
         setMessage('Call initiated successfully! You should receive a call shortly.')
         setPhoneNumber('') // Clear the input
       } else {
-        setError(data.error || 'Failed to initiate call')
+        setError('Only US phone numbers are supported')
       }
     } catch (err) {
       setError('Network error. Please try again.')
